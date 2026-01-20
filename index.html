@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project 1</title>
+    <meta name="google" content="notranslate" />
+    <link rel="shortcut icon" href="assets/favicon.webp" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="css-doodle.min.js"></script>
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <css-doodle>
+      :doodle { @grid: 6x1 / 100vmax; overflow: hidden; } :container { transform:
+      scale(1.5); @min-size: 100vmax; } mix-blend-mode: difference;
+      background-blend-mode: difference; background: @multi(10, ( linear-gradient(
+      @r(360deg), @multi(5, @pick( rgb(@r(255), @r(255), @r(255)), #fff, #fff,
+      #fff )) ), radial-gradient( @multi(5, @pick( rgb(@r(255), @r(255), @r(255)),
+      #fff, #fff, #fff )) ) )); position: absolute; @size: 100%; left: 0; top: 0;
+      animation: r @r(30s, 60s) linear infinite; animation-delay: calc(@r(2s, 20s)
+      * -1); @keyframes r { to { transform: rotate(@pick(1turn, -1turn)) } }
+    </css-doodle>
+  </body>
+</html>
